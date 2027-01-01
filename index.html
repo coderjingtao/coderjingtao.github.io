@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta
+    name="description"
+    content="Jingtao Liu — Senior Software & AI Engineer specializing in GenAI Agents, Workflow Automation, Microservices, and Enterprise Platforms."
+  />
+  <title>Jingtao Liu · Senior Software &amp; AI Engineer</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
+  <meta name="theme-color" content="#FAFBFC" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0B111A" media="(prefers-color-scheme: dark)" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('resume-theme');
+        var theme = saved === 'dark' || saved === 'light' ? saved : 'light';
+        document.documentElement.dataset.theme = theme;
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        if (meta) meta.content = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
